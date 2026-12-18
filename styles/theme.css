@@ -1,0 +1,684 @@
+
+/* ==========================================================
+   RUSA INTELLIGENCE — ENTERPRISE DARK THEME
+   Brand: RUSA Analytics
+   Primary: Navy / Red / White
+   ========================================================== */
+
+/* ---------- GLOBAL THEME ---------- */
+
+:root {
+    --rusa-bg: #071225;
+    --rusa-bg-secondary: #0B1930;
+    --rusa-sidebar: #09162B;
+    --rusa-card: #0E203B;
+    --rusa-card-light: #132846;
+    --rusa-border: #263B59;
+
+    --rusa-red: #EF233C;
+    --rusa-red-dark: #C91832;
+    --rusa-red-light: #FF5368;
+
+    --rusa-white: #F8FAFC;
+    --rusa-text: #E2E8F0;
+    --rusa-muted: #94A3B8;
+
+    --rusa-green: #22C55E;
+    --rusa-blue: #3B82F6;
+    --rusa-yellow: #F59E0B;
+}
+
+/* ---------- APPLICATION BACKGROUND ---------- */
+
+.stApp {
+    background: var(--rusa-bg) !important;
+    color: var(--rusa-text) !important;
+}
+
+[data-testid="stAppViewContainer"] {
+    background: var(--rusa-bg) !important;
+}
+
+[data-testid="stMain"] {
+    background: var(--rusa-bg) !important;
+}
+
+[data-testid="stMainBlockContainer"] {
+    max-width: 1600px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* ---------- HEADER ---------- */
+
+[data-testid="stHeader"] {
+    background: rgba(7, 18, 37, 0.95) !important;
+}
+
+[data-testid="stToolbar"] {
+    background: transparent !important;
+}
+
+/* ---------- SIDEBAR ---------- */
+
+[data-testid="stSidebar"] {
+    background: var(--rusa-sidebar) !important;
+    border-right: 1px solid var(--rusa-border);
+}
+
+[data-testid="stSidebar"] > div:first-child {
+    background: var(--rusa-sidebar) !important;
+}
+
+[data-testid="stSidebar"] * {
+    color: var(--rusa-text);
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: var(--rusa-white) !important;
+}
+
+[data-testid="stSidebar"] hr {
+    border-color: var(--rusa-border);
+}
+
+/* Sidebar navigation buttons */
+
+[data-testid="stSidebar"] .stButton > button {
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    color: var(--rusa-text);
+    border: 1px solid transparent;
+    border-radius: 8px;
+    padding: 10px 12px;
+    transition: 0.2s ease;
+}
+
+[data-testid="stSidebar"] .stButton > button:hover {
+    background: #172B49;
+    color: var(--rusa-white);
+    border-color: var(--rusa-border);
+}
+
+/* ---------- HEADINGS ---------- */
+
+h1, h2, h3, h4 {
+    color: var(--rusa-white) !important;
+    font-weight: 700 !important;
+}
+
+h1 {
+    letter-spacing: -0.7px;
+}
+
+p, label, span {
+    color: var(--rusa-text);
+}
+
+small {
+    color: var(--rusa-muted) !important;
+}
+
+/* ---------- LINKS ---------- */
+
+a {
+    color: var(--rusa-red-light) !important;
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--rusa-white) !important;
+}
+
+/* ---------- KPI METRIC CARDS ---------- */
+
+[data-testid="stMetric"] {
+    background: var(--rusa-card);
+    border: 1px solid var(--rusa-border);
+    border-radius: 12px;
+    padding: 18px 20px;
+    transition: 0.2s ease;
+}
+
+[data-testid="stMetric"]:hover {
+    border-color: var(--rusa-red);
+    transform: translateY(-2px);
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--rusa-muted) !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--rusa-white) !important;
+    font-weight: 700;
+}
+
+/* ---------- KPI DELTA READABILITY ---------- */
+
+[data-testid="stMetricDelta"] {
+    background: rgba(148, 163, 184, 0.12) !important;
+    font-weight: 700 !important;
+    opacity: 1 !important;
+    border-radius: 20px !important;
+    padding: 4px 9px !important;
+}
+
+[data-testid="stMetricDelta"] * {
+    font-weight: 700 !important;
+    opacity: 1 !important;
+}
+
+/* ---------- KPI DELTA ARROW COLORS ---------- */
+
+[data-testid="stMetricDelta"] {
+    font-weight: 700 !important;
+    opacity: 1 !important;
+}
+
+/* ---------- CUSTOM PLATFORM CARDS ---------- */
+
+.rusa-card {
+    background: linear-gradient(
+        145deg,
+        #102441,
+        #0B1930
+    );
+    border: 1px solid var(--rusa-border);
+    border-radius: 13px;
+    padding: 20px;
+    margin-bottom: 15px;
+    transition: all 0.25s ease;
+}
+
+.rusa-card:hover {
+    border-color: var(--rusa-red);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.rusa-card h3 {
+    color: var(--rusa-white);
+    margin-bottom: 10px;
+}
+
+.rusa-card p {
+    color: var(--rusa-muted);
+}
+
+/* ---------- AI COPILOT ---------- */
+
+.rusa-copilot {
+    background: var(--rusa-card);
+    border: 1px solid var(--rusa-border);
+    border-radius: 14px;
+    padding: 20px;
+    min-height: 400px;
+}
+
+.rusa-copilot-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 1px solid var(--rusa-border);
+    padding-bottom: 15px;
+    margin-bottom: 18px;
+}
+
+.rusa-copilot-header h2 {
+    color: var(--rusa-white);
+    margin: 0;
+}
+
+.rusa-chat-user {
+    background: #18345B;
+    color: var(--rusa-white);
+    padding: 13px 16px;
+    border-radius: 12px 12px 3px 12px;
+    margin: 12px 0;
+    margin-left: 12%;
+}
+
+.rusa-chat-assistant {
+    background: #122744;
+    color: var(--rusa-text);
+    border-left: 3px solid var(--rusa-red);
+    padding: 14px 16px;
+    border-radius: 4px 12px 12px 12px;
+    margin: 12px 0;
+    margin-right: 8%;
+}
+
+/* ---------- AI AGENT STUDIO ---------- */
+
+.rusa-agent-card {
+    background: linear-gradient(
+        145deg,
+        #142B4A,
+        #0C1C34
+    );
+    border: 1px solid var(--rusa-border);
+    border-radius: 12px;
+    padding: 17px;
+    min-height: 180px;
+    transition: 0.25s ease;
+}
+
+.rusa-agent-card:hover {
+    border-color: var(--rusa-red);
+    box-shadow: 0 5px 20px rgba(239, 35, 60, 0.12);
+    transform: translateY(-3px);
+}
+
+.rusa-agent-icon {
+    color: var(--rusa-red);
+    font-size: 28px;
+}
+
+.rusa-agent-card h3 {
+    color: var(--rusa-white);
+    font-size: 17px;
+}
+
+.rusa-agent-card p {
+    color: var(--rusa-muted);
+    font-size: 13px;
+}
+
+/* ---------- RED PRIMARY BUTTONS ---------- */
+
+.stButton > button,
+.stFormSubmitButton > button {
+    background: var(--rusa-red) !important;
+    color: #FFFFFF !important;
+    border: 1px solid var(--rusa-red) !important;
+    border-radius: 8px !important;
+    padding: 8px 18px !important;
+    font-weight: 600 !important;
+    transition: 0.2s ease;
+}
+
+.stButton > button:hover,
+.stFormSubmitButton > button:hover {
+    background: var(--rusa-red-dark) !important;
+    border-color: var(--rusa-red-dark) !important;
+    color: #FFFFFF !important;
+}
+
+/* ---------- INPUTS ---------- */
+
+.stTextInput input,
+.stTextArea textarea,
+.stNumberInput input {
+    background: #0B1A30 !important;
+    color: var(--rusa-white) !important;
+    border: 1px solid var(--rusa-border) !important;
+    border-radius: 8px !important;
+}
+
+.stTextInput input:focus,
+.stTextArea textarea:focus {
+    border-color: var(--rusa-red) !important;
+    box-shadow: 0 0 0 1px var(--rusa-red) !important;
+}
+
+.stSelectbox div[data-baseweb="select"] {
+    background: #0B1A30 !important;
+    color: var(--rusa-white) !important;
+}
+
+/* ---------- TABS ---------- */
+
+.stTabs [data-baseweb="tab-list"] {
+    background: var(--rusa-bg-secondary);
+    border-bottom: 1px solid var(--rusa-border);
+    gap: 10px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    color: var(--rusa-muted) !important;
+    background: transparent;
+}
+
+.stTabs [aria-selected="true"] {
+    color: var(--rusa-white) !important;
+    border-bottom: 3px solid var(--rusa-red) !important;
+}
+
+/* ---------- DATA TABLES ---------- */
+
+[data-testid="stDataFrame"],
+[data-testid="stTable"] {
+    border: 1px solid var(--rusa-border);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* ---------- CHART CONTAINERS ---------- */
+
+.rusa-chart-card {
+    background: var(--rusa-card);
+    border: 1px solid var(--rusa-border);
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* ---------- INSIGHTS PANEL ---------- */
+
+.rusa-insight {
+    background: #102441;
+    border-left: 3px solid var(--rusa-red);
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-bottom: 12px;
+}
+
+.rusa-insight-title {
+    color: var(--rusa-white);
+    font-weight: 700;
+}
+
+.rusa-insight-text {
+    color: var(--rusa-muted);
+    font-size: 14px;
+}
+
+/* ---------- STATUS BADGES ---------- */
+
+.rusa-status-live {
+    color: #22C55E;
+    font-weight: 700;
+}
+
+.rusa-status-pending {
+    color: #F59E0B;
+    font-weight: 700;
+}
+
+.rusa-status-error {
+    color: #EF4444;
+    font-weight: 700;
+}
+
+/* ---------- NOTIFICATION / INFO BOX ---------- */
+
+[data-testid="stAlert"] {
+    background: #10213A !important;
+    color: #E6EDF7 !important;
+    border: 1px solid #263F60 !important;
+    border-left: 4px solid #E63946 !important;
+    border-radius: 10px !important;
+}
+
+[data-testid="stAlert"] p,
+[data-testid="stAlert"] span,
+[data-testid="stAlert"] div {
+    color: #E6EDF7 !important;
+}
+
+/* ---------- DIVIDERS ---------- */
+
+hr {
+    border-color: var(--rusa-border) !important;
+}
+
+/* ---------- EXPANDERS ---------- */
+
+[data-testid="stExpander"] {
+    background: var(--rusa-card);
+    border: 1px solid var(--rusa-border);
+    border-radius: 10px;
+}
+
+/* ---------- SCROLLBAR ---------- */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--rusa-bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #344762;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--rusa-red);
+}
+
+/* ---------- FOOTER ---------- */
+
+footer {
+    visibility: hidden;
+}
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+
+@media (max-width: 900px) {
+    [data-testid="stMainBlockContainer"] {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .rusa-card,
+    .rusa-agent-card {
+        margin-bottom: 12px;
+    }
+}
+
+/* ==========================================================
+   RUSA COPILOT — CHAT READABILITY IMPROVEMENTS
+   ========================================================== */
+
+/* Assistant and user message text */
+
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"],
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"] p,
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"] li,
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"] span {
+    color: #F8FAFC !important;
+}
+
+/* Bold text inside Copilot responses */
+
+[data-testid="stChatMessage"] strong {
+    color: #FFFFFF !important;
+    font-weight: 700 !important;
+}
+
+/* Lists and customer spending details */
+
+[data-testid="stChatMessage"] ul,
+[data-testid="stChatMessage"] ol {
+    color: #F8FAFC !important;
+    padding-left: 24px !important;
+}
+
+[data-testid="stChatMessage"] li {
+    margin-bottom: 7px !important;
+}
+
+/* Copilot question input */
+
+[data-testid="stTextArea"] textarea {
+    background: #0B1A30 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #405675 !important;
+    border-radius: 10px !important;
+    font-size: 15px !important;
+    caret-color: #EF233C !important;
+}
+
+/* Visible placeholder example */
+
+[data-testid="stTextArea"] textarea::placeholder {
+    color: #AABBD0 !important;
+    opacity: 1 !important;
+    -webkit-text-fill-color: #AABBD0 !important;
+}
+
+/* Input focus */
+
+[data-testid="stTextArea"] textarea:focus {
+    border-color: #EF233C !important;
+    box-shadow: 0 0 0 1px #EF233C !important;
+}
+
+/* Copilot input label */
+
+[data-testid="stTextArea"] label {
+    color: #F8FAFC !important;
+    font-weight: 600 !important;
+}
+
+/* Chat response code blocks */
+
+[data-testid="stChatMessage"] code {
+    color: #FF8A9A !important;
+    background: #172B49 !important;
+}
+/* ---------- FORECASTING NOTICE ---------- */
+
+.rusa-forecast-notice {
+    background: #10213A !important;
+    color: #E6EDF7 !important;
+    border: 1px solid #263F60 !important;
+    border-left: 4px solid #E63946 !important;
+    border-radius: 10px !important;
+    padding: 18px 20px !important;
+    margin: 12px 0 20px 0 !important;
+    font-size: 15px !important;
+}
+
+/* ---------- REPORT DOWNLOAD BUTTON ---------- */
+
+[data-testid="stDownloadButton"] button {
+    background-color: #EF233C !important;
+    color: #FFFFFF !important;
+    border: 1px solid #EF233C !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+}
+
+[data-testid="stDownloadButton"] button p,
+[data-testid="stDownloadButton"] button span {
+    color: #FFFFFF !important;
+}
+
+[data-testid="stDownloadButton"] button:hover {
+    background-color: #C91832 !important;
+    border-color: #C91832 !important;
+    color: #FFFFFF !important;
+}
+
+/* Highest and Lowest Daily Revenue KPI Hover */
+.revenue-kpi-card {
+    transition: all 0.25s ease;
+}
+
+.revenue-kpi-card:hover {
+    transform: translateY(-5px);
+    border: 1px solid #EF233C !important;
+    box-shadow: 0 8px 20px rgba(239, 35, 60, 0.20);
+}
+
+/* =========================================
+   RUSA INTELLIGENCE - NEW CHAT WELCOME
+========================================= */
+
+.rusa-welcome-panel {
+    background: linear-gradient(145deg, #102441, #0B1930);
+    border: 1px solid #263D5C;
+    border-radius: 16px;
+    padding: 38px 24px;
+    margin: 10px 0 20px 0;
+    text-align: center;
+    min-height: 290px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.20);
+}
+
+.rusa-welcome-icon {
+    width: 66px;
+    height: 66px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px auto;
+    background: rgba(239, 35, 60, 0.12);
+    border: 1px solid rgba(239, 35, 60, 0.45);
+    border-radius: 18px;
+    font-size: 34px;
+}
+
+.rusa-welcome-eyebrow {
+    color: #EF233C;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.rusa-welcome-panel h2 {
+    color: #F8FAFC;
+    font-size: 27px;
+    font-weight: 700;
+    margin: 0 0 12px 0;
+}
+
+.rusa-welcome-description {
+    color: #CBD5E1;
+    font-size: 15px;
+    margin: 0;
+}
+
+.rusa-welcome-divider {
+    width: 65px;
+    height: 3px;
+    background: #EF233C;
+    border-radius: 5px;
+    margin: 22px auto;
+}
+
+.rusa-welcome-instruction {
+    color: #F8FAFC;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.rusa-welcome-capabilities {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.rusa-welcome-capabilities span {
+    background: #142B4A;
+    border: 1px solid #314966;
+    color: #CBD5E1;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+@media (max-width: 768px) {
+    .rusa-welcome-panel {
+        padding: 28px 14px;
+    }
+
+    .rusa-welcome-panel h2 {
+        font-size: 22px;
+    }
+
+    .rusa-welcome-capabilities {
+        gap: 7px;
+    }
+}
